@@ -1,0 +1,178 @@
+{% extends "base.html" %}
+
+{% block title %}Career Carrier - Discover Your Perfect Career Path{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/homepage.css') }}">
+{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">
+            Discover Your <span class="gradient-text">Perfect Career</span>
+        </h1>
+        <p class="hero-subtitle">
+            Take our AI-powered assessment and get personalized career recommendations based on your unique personality, skills, and interests
+        </p>
+        <div class="hero-actions">
+            <a href="{{ url_for('assessment') }}" class="btn btn-primary btn-large">
+                <i class="fas fa-play-circle"></i> Start Free Assessment
+            </a>
+            <a href="#features" class="btn btn-ghost btn-large">
+                <i class="fas fa-info-circle"></i> Learn More
+            </a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <h3>For Students</h3>
+                <p>Class 9 to College</p>
+            </div>
+            <div class="stat-item">
+                <h3>100+</h3>
+                <p>Career Options</p>
+            </div>
+            <div class="stat-item">
+                <h3>Guided</h3>
+                <p>Step-by-step journey</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="features">
+    <div class="container">
+        <h2 class="section-title">Why Choose Career Carrier?</h2>
+        <p class="section-subtitle">Everything you need to plan your perfect career path</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>AI-Powered Assessment</h3>
+                <p>Advanced algorithms analyze your personality, skills, and interests to match you with ideal careers from 100+ options.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>College Recommendations</h3>
+                <p>Get personalized college suggestions based on your career goals, preferred location, and budget constraints.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3>24/7 AI Counselor</h3>
+                <p>Chat with our intelligent AI career counselor anytime for guidance, doubts, and next-step suggestions.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Career Insights Dashboard</h3>
+                <p>See which careers are most explored and understand popular choices using simple analytics on your results.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-id-card"></i>
+                </div>
+                <h3>Portfolio Builder</h3>
+                <p>Create a student portfolio with your strengths, activities, and projects, ready to share as a clean PDF.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-file-pdf"></i>
+                </div>
+                <h3>Downloadable Reports</h3>
+                <p>Download your assessment results and portfolio as professional-looking PDF reports to share with parents or mentors.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works -->
+<section id="how-it-works" class="how-it-works">
+    <div class="container">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">Get started in just 4 simple steps</p>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Take Assessment</h3>
+                <p>Answer 15 personality-based questions in just 5 minutes.</p>
+            </div>
+            <div class="step-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Get Results</h3>
+                <p>Receive your top 10 career matches with detailed insights.</p>
+            </div>
+            <div class="step-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Explore Paths</h3>
+                <p>Browse colleges, courses, and related information for each career.</p>
+            </div>
+            <div class="step-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Take Action</h3>
+                <p>Start learning, building skills, and creating your future.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+    <div class="container">
+        <h2 class="section-title">What Students Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Career Carrier helped me discover my passion for data science. The assessment was spot-on and the course recommendations were incredibly helpful!"</p>
+                <div class="testimonial-author">
+                    <strong>Priya Sharma</strong>
+                    <span>B.Tech Student, Mumbai</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"I was confused between engineering and design. This platform gave me clarity and a detailed roadmap. Now I'm pursuing UX Design and loving it!"</p>
+                <div class="testimonial-author">
+                    <strong>Rahul Verma</strong>
+                    <span>Design Student, Bangalore</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"The AI counselor answered all my career doubts. The college recommendations matched my budget and location perfectly. Highly recommended!"</p>
+                <div class="testimonial-author">
+                    <strong>Ananya Patel</strong>
+                    <span>12th Grade, Delhi</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+    <div class="container">
+        <h2>Ready to Discover Your Future?</h2>
+        <p>Join students across India who are exploring their perfect career path.</p>
+        <a href="{{ url_for('assessment') }}" class="btn btn-primary btn-large">
+            <i class="fas fa-rocket"></i> Start Your Journey Now
+        </a>
+    </div>
+</section>
+{% endblock %}

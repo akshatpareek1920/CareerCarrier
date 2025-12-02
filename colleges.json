@@ -1,0 +1,1519 @@
+[
+  {
+    "name": "IIT Delhi",
+    "location": "Delhi",
+    "courses": [
+      "Computer Science",
+      "Mathematics & Computing",
+      "AI & Data Science",
+      "Mechanical Engineering"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.8,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://home.iitd.ac.in"
+  },
+  {
+    "name": "Delhi University - SRCC",
+    "location": "Delhi",
+    "courses": [
+      "B.Com",
+      "Economics",
+      "Finance",
+      "Management"
+    ],
+    "fees": "₹20,000-50,000/year",
+    "rating": 4.7,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.srcc.edu"
+  },
+  {
+    "name": "Delhi University - St. Stephens",
+    "location": "Delhi",
+    "courses": [
+      "Economics",
+      "History",
+      "English",
+      "Philosophy"
+    ],
+    "fees": "₹30,000-60,000/year",
+    "rating": 4.7,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://www.ststephens.edu"
+  },
+  {
+    "name": "AIIMS Delhi",
+    "location": "Delhi",
+    "courses": [
+      "MBBS",
+      "MD",
+      "MS",
+      "Nursing"
+    ],
+    "fees": "₹5,000-10,000/year",
+    "rating": 4.9,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.aiims.edu"
+  },
+  {
+    "name": "NLU Delhi",
+    "location": "Delhi",
+    "courses": [
+      "BA LLB",
+      "LLM",
+      "PhD Law"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.6,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://nludelhi.ac.in"
+  },
+  {
+    "name": "Jamia Millia Islamia",
+    "location": "Delhi",
+    "courses": [
+      "Engineering",
+      "Mass Communication",
+      "Architecture",
+      "Education"
+    ],
+    "fees": "₹50,000-1.5 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.jmi.ac.in"
+  },
+  {
+    "name": "Amity University",
+    "location": "Noida, Delhi NCR",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Law",
+      "Design"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.amity.edu"
+  },
+  {
+    "name": "IP University",
+    "location": "Delhi",
+    "courses": [
+      "Engineering",
+      "Law",
+      "Medical",
+      "Management"
+    ],
+    "fees": "₹50,000-2 Lakhs/year",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.ipu.ac.in"
+  },
+  {
+    "name": "DTU (Delhi Technological University)",
+    "location": "Delhi",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "IT",
+      "Electronics"
+    ],
+    "fees": "₹1-2 Lakhs/year",
+    "rating": 4.5,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.dtu.ac.in"
+  },
+  {
+    "name": "NSIT (Netaji Subhas University)",
+    "location": "Delhi",
+    "courses": [
+      "Engineering",
+      "IT",
+      "Electronics",
+      "Instrumentation"
+    ],
+    "fees": "₹1-1.5 Lakhs/year",
+    "rating": 4.4,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://www.nsut.ac.in"
+  },
+  {
+    "name": "Bennett University",
+    "location": "Greater Noida, Delhi NCR",
+    "courses": [
+      "Engineering",
+      "Law",
+      "Media",
+      "Management"
+    ],
+    "fees": "₹2.5-4 Lakhs/year",
+    "rating": 4.0,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.bennett.edu.in"
+  },
+  {
+    "name": "Shiv Nadar University",
+    "location": "Greater Noida, Delhi NCR",
+    "courses": [
+      "Engineering",
+      "Economics",
+      "Humanities",
+      "Management"
+    ],
+    "fees": "₹3-5 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://snu.edu.in"
+  },
+  {
+    "name": "Ashoka University",
+    "location": "Sonipat, Delhi NCR",
+    "courses": [
+      "Liberal Arts",
+      "Economics",
+      "Political Science",
+      "Biology"
+    ],
+    "fees": "₹6-8 Lakhs/year",
+    "rating": 4.5,
+    "placements": "Excellent",
+    "type": "Private",
+    "website": "https://www.ashoka.edu.in"
+  },
+  {
+    "name": "JNU (Jawaharlal Nehru University)",
+    "location": "Delhi",
+    "courses": [
+      "Social Sciences",
+      "Languages",
+      "Sciences",
+      "International Studies"
+    ],
+    "fees": "₹5,000-20,000/year",
+    "rating": 4.6,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.jnu.ac.in"
+  },
+  {
+    "name": "Lady Shri Ram College",
+    "location": "Delhi",
+    "courses": [
+      "Arts",
+      "Commerce",
+      "Economics",
+      "Psychology"
+    ],
+    "fees": "₹20,000-40,000/year",
+    "rating": 4.6,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://www.lsr.edu.in"
+  },
+  {
+    "name": "IIT Bombay",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Computer Science",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Chemical Engineering"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.8,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iitb.ac.in"
+  },
+  {
+    "name": "TISS Mumbai",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Social Work",
+      "Human Resources",
+      "Health Administration",
+      "Education"
+    ],
+    "fees": "₹50,000-1 Lakh/year",
+    "rating": 4.6,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://www.tiss.edu"
+  },
+  {
+    "name": "VJTI Mumbai",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "IT",
+      "Production"
+    ],
+    "fees": "₹50,000-1 Lakh/year",
+    "rating": 4.4,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://vjti.ac.in"
+  },
+  {
+    "name": "Mumbai University - Jai Hind",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Commerce",
+      "Economics",
+      "Mass Media",
+      "IT"
+    ],
+    "fees": "₹30,000-80,000/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.jaihindcollege.com"
+  },
+  {
+    "name": "NMIMS Mumbai",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "MBA",
+      "Engineering",
+      "Law",
+      "Commerce"
+    ],
+    "fees": "₹4-6 Lakhs/year",
+    "rating": 4.5,
+    "placements": "Excellent",
+    "type": "Private",
+    "website": "https://www.nmims.edu"
+  },
+  {
+    "name": "SP Jain Institute",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Management",
+      "Finance",
+      "Marketing",
+      "Global MBA"
+    ],
+    "fees": "₹15-20 Lakhs (2 years)",
+    "rating": 4.4,
+    "placements": "Excellent",
+    "type": "Private",
+    "website": "https://www.spjain.org"
+  },
+  {
+    "name": "St. Xavier's College",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Management"
+    ],
+    "fees": "₹40,000-1 Lakh/year",
+    "rating": 4.5,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.xaviers.edu"
+  },
+  {
+    "name": "KJ Somaiya",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Science",
+      "Commerce"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.somaiya.edu"
+  },
+  {
+    "name": "DJ Sanghvi College",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "IT",
+      "Electronics"
+    ],
+    "fees": "₹1.5-2.5 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.djsce.ac.in"
+  },
+  {
+    "name": "Thadomal Shahani",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Commerce",
+      "Management",
+      "IT",
+      "Accounting"
+    ],
+    "fees": "₹50,000-1 Lakh/year",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.tsec.edu"
+  },
+  {
+    "name": "Narsee Monjee College",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Commerce",
+      "Economics",
+      "Management",
+      "Finance"
+    ],
+    "fees": "₹60,000-1.2 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.nmcollege.in"
+  },
+  {
+    "name": "HR College",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Commerce",
+      "Economics",
+      "Accounting",
+      "Finance"
+    ],
+    "fees": "₹50,000-1 Lakh/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.hrcollege.edu"
+  },
+  {
+    "name": "Wilson College",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Arts",
+      "Commerce",
+      "Science",
+      "Mass Media"
+    ],
+    "fees": "₹30,000-70,000/year",
+    "rating": 4.0,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.wilsoncollege.edu"
+  },
+  {
+    "name": "Ruia College",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Science",
+      "Arts",
+      "Commerce",
+      "Technology"
+    ],
+    "fees": "₹20,000-60,000/year",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.ruiacollege.edu"
+  },
+  {
+    "name": "Mithibai College",
+    "location": "Mumbai, Maharashtra",
+    "courses": [
+      "Commerce",
+      "Science",
+      "Arts",
+      "Management"
+    ],
+    "fees": "₹40,000-90,000/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.mithibai.ac.in"
+  },
+  {
+    "name": "IIT Jodhpur",
+    "location": "Jodhpur, Rajasthan (Near Jaipur)",
+    "courses": [
+      "Computer Science",
+      "Mechanical",
+      "Electrical",
+      "AI"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.5,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iitj.ac.in"
+  },
+  {
+    "name": "MNIT Jaipur",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Civil",
+      "Architecture"
+    ],
+    "fees": "₹1.5-2 Lakhs/year",
+    "rating": 4.4,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.mnit.ac.in"
+  },
+  {
+    "name": "Manipal University Jaipur",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Design",
+      "Architecture"
+    ],
+    "fees": "₹3-5 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://jaipur.manipal.edu"
+  },
+  {
+    "name": "LNM Institute of Information Technology",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Computer Science",
+      "Electronics",
+      "IT",
+      "Data Science"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://www.lnmiit.ac.in"
+  },
+  {
+    "name": "Rajasthan University",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Law"
+    ],
+    "fees": "₹15,000-50,000/year",
+    "rating": 4.0,
+    "placements": "Moderate",
+    "type": "Government",
+    "website": "https://www.uniraj.ac.in"
+  },
+  {
+    "name": "Jaipur National University",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Law",
+      "Pharmacy"
+    ],
+    "fees": "₹1.5-3 Lakhs/year",
+    "rating": 3.9,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.jnujaipur.ac.in"
+  },
+  {
+    "name": "Poornima University",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Design",
+      "Commerce"
+    ],
+    "fees": "₹1.5-2.5 Lakhs/year",
+    "rating": 3.8,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.poornima.edu.in"
+  },
+  {
+    "name": "JECRC University",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Management",
+      "Law"
+    ],
+    "fees": "₹1.5-3 Lakhs/year",
+    "rating": 3.9,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.jecrcuniversity.edu.in"
+  },
+  {
+    "name": "Amity University Jaipur",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Engineering",
+      "Law",
+      "Management",
+      "Design"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.0,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.amity.edu/jaipur"
+  },
+  {
+    "name": "Vivekananda Global University",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Law",
+      "Commerce"
+    ],
+    "fees": "₹1.5-2.5 Lakhs/year",
+    "rating": 3.7,
+    "placements": "Moderate",
+    "type": "Private",
+    "website": "https://www.vgu.ac.in"
+  },
+  {
+    "name": "Arya College of Engineering",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Computer Science",
+      "Mechanical",
+      "Civil",
+      "IT"
+    ],
+    "fees": "₹80,000-1.5 Lakhs/year",
+    "rating": 3.8,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.aryacollege.in"
+  },
+  {
+    "name": "Swami Keshvanand Institute",
+    "location": "Jaipur, Rajasthan",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Architecture",
+      "Commerce"
+    ],
+    "fees": "₹1-2 Lakhs/year",
+    "rating": 3.9,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.skit.ac.in"
+  },
+  {
+    "name": "IIT Bangalore (IISc)",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Science",
+      "Engineering",
+      "Research",
+      "AI"
+    ],
+    "fees": "₹50,000-1 Lakh/year",
+    "rating": 4.9,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iisc.ac.in"
+  },
+  {
+    "name": "IIM Bangalore",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "MBA",
+      "Executive MBA",
+      "PhD Management"
+    ],
+    "fees": "₹24-28 Lakhs (2 years)",
+    "rating": 4.8,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iimb.ac.in"
+  },
+  {
+    "name": "BITS Pilani Goa",
+    "location": "Goa (Near Bangalore)",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Electronics",
+      "Chemical"
+    ],
+    "fees": "₹4-5 Lakhs/year",
+    "rating": 4.6,
+    "placements": "Excellent",
+    "type": "Private",
+    "website": "https://www.bits-pilani.ac.in/goa"
+  },
+  {
+    "name": "Christ University",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Commerce",
+      "Management",
+      "Law",
+      "Science"
+    ],
+    "fees": "₹1.5-3 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.christuniversity.in"
+  },
+  {
+    "name": "PES University",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "IT",
+      "Electronics"
+    ],
+    "fees": "₹2.5-4 Lakhs/year",
+    "rating": 4.4,
+    "placements": "Excellent",
+    "type": "Private",
+    "website": "https://www.pes.edu"
+  },
+  {
+    "name": "RV College of Engineering",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Computer Science",
+      "Mechanical",
+      "Electronics",
+      "IT"
+    ],
+    "fees": "₹1.5-2.5 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.rvce.edu.in"
+  },
+  {
+    "name": "BMS College of Engineering",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Civil",
+      "Mechanical"
+    ],
+    "fees": "₹1-2 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.bmsce.ac.in"
+  },
+  {
+    "name": "Mount Carmel College",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Commerce",
+      "Science",
+      "Arts",
+      "Management"
+    ],
+    "fees": "₹50,000-1 Lakh/year",
+    "rating": 4.3,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.mccblr.edu.in"
+  },
+  {
+    "name": "Jain University",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Management",
+      "Engineering",
+      "Commerce",
+      "Law"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.jainuniversity.ac.in"
+  },
+  {
+    "name": "Bangalore University",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Law"
+    ],
+    "fees": "₹15,000-40,000/year",
+    "rating": 4.0,
+    "placements": "Moderate",
+    "type": "Government",
+    "website": "https://www.bangaloreuniversity.ac.in"
+  },
+  {
+    "name": "NMIMS Bangalore",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "MBA",
+      "Engineering",
+      "Commerce",
+      "Economics"
+    ],
+    "fees": "₹4-6 Lakhs/year",
+    "rating": 4.4,
+    "placements": "Excellent",
+    "type": "Private",
+    "website": "https://www.nmims.edu/bangalore"
+  },
+  {
+    "name": "MS Ramaiah Institute",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Engineering",
+      "Medical",
+      "Management",
+      "Pharmacy"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.msrit.edu"
+  },
+  {
+    "name": "CMR Institute of Technology",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Computer Science",
+      "IT",
+      "Electronics",
+      "Mechanical"
+    ],
+    "fees": "₹1.5-2.5 Lakhs/year",
+    "rating": 4.0,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.cmrit.ac.in"
+  },
+  {
+    "name": "Dayananda Sagar College",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Civil",
+      "Architecture"
+    ],
+    "fees": "₹1.5-2.5 Lakhs/year",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.dsce.edu.in"
+  },
+  {
+    "name": "Symbiosis Bangalore",
+    "location": "Bangalore, Karnataka",
+    "courses": [
+      "Management",
+      "Law",
+      "Media",
+      "Design"
+    ],
+    "fees": "₹3-5 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.ssbf.edu.in"
+  },
+  {
+    "name": "IIT Madras",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Computer Science",
+      "Aerospace",
+      "Ocean Engineering",
+      "Data Science"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.9,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iitm.ac.in"
+  },
+  {
+    "name": "Anna University",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Engineering",
+      "Technology",
+      "Architecture"
+    ],
+    "fees": "₹50,000-1.5 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.annauniv.edu"
+  },
+  {
+    "name": "VIT Chennai",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Biotechnology",
+      "Design"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.4,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://chennai.vit.ac.in"
+  },
+  {
+    "name": "Loyola College",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Commerce",
+      "Science",
+      "Arts",
+      "Management"
+    ],
+    "fees": "₹40,000-1 Lakh/year",
+    "rating": 4.4,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.loyolacollege.edu"
+  },
+  {
+    "name": "Madras Christian College",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Economics"
+    ],
+    "fees": "₹30,000-80,000/year",
+    "rating": 4.3,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.mcc.edu.in"
+  },
+  {
+    "name": "SRM Institute",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Engineering",
+      "Medical",
+      "Management",
+      "Law"
+    ],
+    "fees": "₹2.5-4 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.srmist.edu.in"
+  },
+  {
+    "name": "SSN College of Engineering",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Computer Science",
+      "IT",
+      "Electronics",
+      "Mechanical"
+    ],
+    "fees": "₹1.5-2.5 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.ssn.edu.in"
+  },
+  {
+    "name": "Stella Maris College",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Social Work"
+    ],
+    "fees": "₹30,000-70,000/year",
+    "rating": 4.3,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.stellamariscollege.edu.in"
+  },
+  {
+    "name": "Presidency College",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Commerce",
+      "Economics",
+      "Computer Science",
+      "Management"
+    ],
+    "fees": "₹20,000-50,000/year",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.presidencycollege.ac.in"
+  },
+  {
+    "name": "Ethiraj College",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Commerce",
+      "Management",
+      "Computer Science",
+      "Economics"
+    ],
+    "fees": "₹25,000-60,000/year",
+    "rating": 4.0,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.ethirajcollege.edu.in"
+  },
+  {
+    "name": "Saveetha University",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Engineering",
+      "Medical",
+      "Dental",
+      "Law"
+    ],
+    "fees": "₹2-5 Lakhs/year",
+    "rating": 4.0,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.saveetha.ac.in"
+  },
+  {
+    "name": "Hindustan University",
+    "location": "Chennai, Tamil Nadu",
+    "courses": [
+      "Engineering",
+      "Architecture",
+      "Management",
+      "Science"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.hindustanuniv.ac.in"
+  },
+  {
+    "name": "IIT Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "Computer Science",
+      "AI",
+      "Biotechnology",
+      "Civil Engineering"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.7,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iith.ac.in"
+  },
+  {
+    "name": "ISB Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "MBA",
+      "Executive MBA",
+      "Finance",
+      "Management"
+    ],
+    "fees": "₹35-40 Lakhs",
+    "rating": 4.8,
+    "placements": "Excellent",
+    "type": "Private",
+    "website": "https://www.isb.edu"
+  },
+  {
+    "name": "University of Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "Science",
+      "Social Sciences",
+      "Engineering",
+      "Management"
+    ],
+    "fees": "₹20,000-1 Lakh/year",
+    "rating": 4.5,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://www.uohyd.ac.in"
+  },
+  {
+    "name": "IIIT Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "Computer Science",
+      "Electronics",
+      "Computational Biology"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.7,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iiit.ac.in"
+  },
+  {
+    "name": "BITS Pilani Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Electronics",
+      "Chemical"
+    ],
+    "fees": "₹4-5 Lakhs/year",
+    "rating": 4.6,
+    "placements": "Excellent",
+    "type": "Private",
+    "website": "https://www.bits-pilani.ac.in/hyderabad"
+  },
+  {
+    "name": "Osmania University",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Engineering"
+    ],
+    "fees": "₹15,000-40,000/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.osmania.ac.in"
+  },
+  {
+    "name": "NIFT Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "Fashion Design",
+      "Textile Design",
+      "Fashion Communication"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.4,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://www.nift.ac.in/hyderabad"
+  },
+  {
+    "name": "ICFAI Business School",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "MBA",
+      "PGDM",
+      "Finance",
+      "Marketing"
+    ],
+    "fees": "₹8-12 Lakhs",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.ibsindia.org"
+  },
+  {
+    "name": "Mahindra University",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "Engineering",
+      "Economics",
+      "Law",
+      "Design"
+    ],
+    "fees": "₹5-7 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.mahindrauniversity.edu.in"
+  },
+  {
+    "name": "CVR College of Engineering",
+    "location": "Hyderabad, Telangana",
+    "courses": [
+      "Computer Science",
+      "IT",
+      "Electronics",
+      "Mechanical"
+    ],
+    "fees": "₹1-2 Lakhs/year",
+    "rating": 4.0,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.cvr.ac.in"
+  },
+  {
+    "name": "COEP Pune",
+    "location": "Pune, Maharashtra",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Mechanical",
+      "Civil"
+    ],
+    "fees": "₹50,000-1 Lakh/year",
+    "rating": 4.4,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://www.coep.org.in"
+  },
+  {
+    "name": "Symbiosis Pune",
+    "location": "Pune, Maharashtra",
+    "courses": [
+      "Law",
+      "Management",
+      "Arts",
+      "Design"
+    ],
+    "fees": "₹3-5 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.siu.edu.in"
+  },
+  {
+    "name": "IISER Pune",
+    "location": "Pune, Maharashtra",
+    "courses": [
+      "Science",
+      "Research",
+      "Biology",
+      "Physics"
+    ],
+    "fees": "₹50,000-1 Lakh/year",
+    "rating": 4.6,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iiserpune.ac.in"
+  },
+  {
+    "name": "VIT Pune",
+    "location": "Pune, Maharashtra",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Biotechnology"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.2,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://pune.vit.ac.in"
+  },
+  {
+    "name": "MIT-WPU",
+    "location": "Pune, Maharashtra",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Design",
+      "Film"
+    ],
+    "fees": "₹2.5-4 Lakhs/year",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.mitwpu.edu.in"
+  },
+  {
+    "name": "Fergusson College",
+    "location": "Pune, Maharashtra",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce"
+    ],
+    "fees": "₹15,000-40,000/year",
+    "rating": 4.3,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.fergusson.edu"
+  },
+  {
+    "name": "Savitribai Phule Pune University",
+    "location": "Pune, Maharashtra",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Engineering"
+    ],
+    "fees": "₹20,000-50,000/year",
+    "rating": 4.1,
+    "placements": "Moderate",
+    "type": "Government",
+    "website": "http://www.unipune.ac.in"
+  },
+  {
+    "name": "SCMHRD Pune",
+    "location": "Pune, Maharashtra",
+    "courses": [
+      "MBA",
+      "HR",
+      "Finance",
+      "Marketing"
+    ],
+    "fees": "₹10-14 Lakhs",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.scmhrd.edu"
+  },
+  {
+    "name": "IIT Kharagpur",
+    "location": "Kharagpur, West Bengal (Near Kolkata)",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Aerospace",
+      "AI"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.7,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iitkgp.ac.in"
+  },
+  {
+    "name": "Jadavpur University",
+    "location": "Kolkata, West Bengal",
+    "courses": [
+      "Engineering",
+      "Arts",
+      "Science"
+    ],
+    "fees": "₹20,000-1 Lakh/year",
+    "rating": 4.4,
+    "placements": "Good",
+    "type": "Government",
+    "website": "http://www.jaduniv.edu.in"
+  },
+  {
+    "name": "Presidency University",
+    "location": "Kolkata, West Bengal",
+    "courses": [
+      "Science",
+      "Arts",
+      "Economics",
+      "Law"
+    ],
+    "fees": "₹15,000-30,000/year",
+    "rating": 4.5,
+    "placements": "Good",
+    "type": "Government",
+    "website": "https://www.presiuniv.ac.in"
+  },
+  {
+    "name": "St. Xavier's College Kolkata",
+    "location": "Kolkata, West Bengal",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce"
+    ],
+    "fees": "₹20,000-50,000/year",
+    "rating": 4.4,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.sxccal.edu"
+  },
+  {
+    "name": "IIM Calcutta",
+    "location": "Kolkata, West Bengal",
+    "courses": [
+      "MBA",
+      "Executive MBA",
+      "PhD"
+    ],
+    "fees": "₹27-31 Lakhs",
+    "rating": 4.8,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iimcal.ac.in"
+  },
+  {
+    "name": "Heritage Institute",
+    "location": "Kolkata, West Bengal",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Hotel Management"
+    ],
+    "fees": "₹2-3 Lakhs/year",
+    "rating": 4.0,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.heritageit.edu"
+  },
+  {
+    "name": "IIM Ahmedabad",
+    "location": "Ahmedabad, Gujarat",
+    "courses": [
+      "MBA",
+      "Executive MBA",
+      "PhD Management"
+    ],
+    "fees": "₹25-30 Lakhs",
+    "rating": 4.8,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://www.iima.ac.in"
+  },
+  {
+    "name": "NID Ahmedabad",
+    "location": "Ahmedabad, Gujarat",
+    "courses": [
+      "Product Design",
+      "Graphic Design",
+      "Animation",
+      "Textile Design"
+    ],
+    "fees": "₹3-4 Lakhs/year",
+    "rating": 4.7,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://www.nid.edu"
+  },
+  {
+    "name": "CEPT University",
+    "location": "Ahmedabad, Gujarat",
+    "courses": [
+      "Architecture",
+      "Planning",
+      "Design",
+      "Technology"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.5,
+    "placements": "Very Good",
+    "type": "Government",
+    "website": "https://cept.ac.in"
+  },
+  {
+    "name": "Nirma University",
+    "location": "Ahmedabad, Gujarat",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Law",
+      "Pharmacy"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.3,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.nirmauni.ac.in"
+  },
+  {
+    "name": "Gujarat University",
+    "location": "Ahmedabad, Gujarat",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Law"
+    ],
+    "fees": "₹15,000-40,000/year",
+    "rating": 4.0,
+    "placements": "Moderate",
+    "type": "Government",
+    "website": "https://www.gujaratuniversity.ac.in"
+  },
+  {
+    "name": "PEC Chandigarh",
+    "location": "Chandigarh",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Aerospace",
+      "Electronics"
+    ],
+    "fees": "₹1-2 Lakhs/year",
+    "rating": 4.5,
+    "placements": "Excellent",
+    "type": "Government",
+    "website": "https://pec.ac.in"
+  },
+  {
+    "name": "Panjab University",
+    "location": "Chandigarh",
+    "courses": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Law"
+    ],
+    "fees": "₹15,000-50,000/year",
+    "rating": 4.3,
+    "placements": "Good",
+    "type": "Government",
+    "website": "http://puchd.ac.in"
+  },
+  {
+    "name": "Chitkara University",
+    "location": "Chandigarh",
+    "courses": [
+      "Engineering",
+      "Management",
+      "Hospitality",
+      "Pharmacy"
+    ],
+    "fees": "₹2-4 Lakhs/year",
+    "rating": 4.1,
+    "placements": "Good",
+    "type": "Private",
+    "website": "https://www.chitkara.edu.in"
+  },
+  {
+    "name": "Thapar Institute",
+    "location": "Patiala (Near Chandigarh)",
+    "courses": [
+      "Engineering",
+      "Computer Science",
+      "Biotechnology"
+    ],
+    "fees": "₹3-5 Lakhs/year",
+    "rating": 4.4,
+    "placements": "Very Good",
+    "type": "Private",
+    "website": "https://www.thapar.edu"
+  }
+]

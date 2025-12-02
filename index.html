@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Assessment - Career Carrier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<body>
+    <!-- Topbar -->
+    <div class="topbar">
+        <div class="brand">
+            <!-- Changed icon from compass to graduation-cap -->
+            <i class="fas fa-graduation-cap"></i> Career Carrier
+        </div>
+        <div class="topbar-controls">
+            <button id="dark-toggle" class="icon-btn" title="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+            <button id="save-progress" class="icon-btn" title="Save Progress"><i class="fas fa-save"></i></button>
+            <button id="load-progress" class="icon-btn" title="Load Progress"><i class="fas fa-folder-open"></i></button>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- Header Section -->
+        <div class="header-section">
+            <lottie-player src="https://assets5.lottiefiles.com/packages/lf20_V9t630.json"
+                background="transparent" speed="1"
+                style="width: 200px; height: 200px; margin: 0 auto;" loop autoplay>
+            </lottie-player>
+            <h1>Discover Your Ideal Career Path</h1>
+            <p class="lead">Answer 25 questions to find careers that match your personality, skills, and interests</p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-wrap">
+            <div id="progress-bar"></div>
+        </div>
+        <p class="progress-text" id="progress-text">Question 1 of 25</p>
+
+        <!-- Step Container (For questions) -->
+        <div id="step-container" class="step-container"></div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="prev-btn" class="btn ghost disabled"><i class="fas fa-arrow-left"></i> Previous</button>
+            <button id="next-btn" class="btn primary disabled">Next <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <!-- Time Estimate (replaced with a quote) -->
+        <div class="time-estimate">
+            <i class="fas fa-quote-left"></i>
+            The only way to do great work is to love what you do. – Steve Jobs
+        </div>
+
+    </div> <!-- container -->
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2025 Career Carrier. Powered by AI &amp; Data Science.</p>
+        <p>
+            <a href="/analytics" target="_blank">View Analytics</a> |
+            <a href="#" id="about-link">About</a>
+        </p>
+    </div>
+    <script>
+        // Inject questions from Flask
+        const QUESTIONS = {{ questions|tojson }};
+    </script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

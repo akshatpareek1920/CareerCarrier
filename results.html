@@ -1,0 +1,437 @@
+{% extends "base.html" %}
+
+{% block title %}Your Career Results - Career Compass{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/results.css') }}">
+
+<style>
+/* ===== VICTORY & MICRO-ANIMATIONS ===== */
+
+/* Confetti pieces (created via JS) */
+.confetti-piece {
+  position: fixed;
+  width: 8px;
+  height: 14px;
+  border-radius: 3px;
+  top: -20px;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0;
+  transform-origin: center;
+  animation: confetti-fall 3.2s ease-out forwards;
+  filter: drop-shadow(0 0 3px rgba(255,255,255,0.6));
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translate3d(0, -20px, 0) rotateZ(0deg);
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--x-offset, 40px), 110vh, 0) rotateZ(620deg);
+    opacity: 0;
+  }
+}
+
+/* Success banner container glow */
+.success-banner {
+  position: relative;
+  overflow: hidden;
+  animation: slideInDown 0.6s ease-out, bannerPulse 1.2s ease-out 0.6s;
+}
+
+.success-banner::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: radial-gradient(circle at top left, rgba(16,185,129,0.25), transparent 55%),
+              radial-gradient(circle at bottom right, rgba(59,130,246,0.25), transparent 55%);
+  opacity: 0;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  animation: bannerGlow 3.5s ease-in-out 0.4s forwards;
+}
+
+.success-banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -40%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.18), transparent);
+  opacity: 0;
+  transform: skewX(-20deg);
+  pointer-events: none;
+  animation: bannerShimmer 1.6s ease-out 0.9s forwards;
+}
+
+/* Check icon pop */
+.success-icon {
+  animation: checkmark-pop 0.55s cubic-bezier(0.175, 0.885, 0.32, 1.4) 0.3s both;
+}
+
+/* Staggered fade-up for career cards */
+.careers-list .career-card {
+  opacity: 0;
+  transform: translateY(18px);
+  animation: cardFadeUp 0.5s ease-out forwards;
+}
+
+.careers-list .career-card:nth-child(1)  { animation-delay: 0.10s; }
+.careers-list .career-card:nth-child(2)  { animation-delay: 0.16s; }
+.careers-list .career-card:nth-child(3)  { animation-delay: 0.22s; }
+.careers-list .career-card:nth-child(4)  { animation-delay: 0.28s; }
+.careers-list .career-card:nth-child(5)  { animation-delay: 0.34s; }
+.careers-list .career-card:nth-child(6)  { animation-delay: 0.40s; }
+.careers-list .career-card:nth-child(7)  { animation-delay: 0.46s; }
+.careers-list .career-card:nth-child(8)  { animation-delay: 0.52s; }
+.careers-list .career-card:nth-child(9)  { animation-delay: 0.58s; }
+.careers-list .career-card:nth-child(10) { animation-delay: 0.64s; }
+
+/* Animated strength bars: width set via JS */
+.progress-fill {
+  width: 0%;
+}
+
+/* Keyframes */
+@keyframes slideInDown {
+  from { transform: translateY(-60px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes bannerPulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.015); }
+}
+
+@keyframes bannerGlow {
+  0%   { opacity: 0; }
+  30%  { opacity: 0.9; }
+  100% { opacity: 0.4; }
+}
+
+@keyframes bannerShimmer {
+  0%   { opacity: 0; transform: translateX(-40%) skewX(-20deg); }
+  20%  { opacity: 1; }
+  100% { opacity: 0; transform: translateX(140%) skewX(-20deg); }
+}
+
+@keyframes checkmark-pop {
+  0%   { transform: scale(0) rotate(-30deg); opacity: 0; }
+  70%  { transform: scale(1.15) rotate(4deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+@keyframes cardFadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="results-container">
+  
+  <!-- Success Banner -->
+  <div class="success-banner">
+    <div class="success-icon">✓</div>
+    <div class="success-content">
+      <h1>Assessment Complete! 🎉</h1>
+      <p>We've analyzed your responses and found your top career matches with personalized recommendations</p>
+    </div>
+  </div>
+
+  <div class="results-grid">
+    
+    <!-- LEFT COLUMN: Career Cards -->
+    <div class="results-main">
+      
+      <div class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🏆</div>
+          <div class="section-title-block">
+            <h2>Your Top 10 Career Matches</h2>
+            <p>Ranked from strongest to weakest match based on your unique profile</p>
+          </div>
+        </div>
+
+        {% if top10 and top10|length > 0 %}
+        <div class="careers-list">
+          {% for career in top10 %}
+          <div class="career-card">
+            <div class="career-rank">#{{ loop.index }}</div>
+            
+            <div class="career-content">
+              <div class="career-top">
+                <div class="career-info">
+                  <h3 class="career-name">{{ career.career }}</h3>
+                  <p class="career-desc">{{ career.description or 'Career focused on applying specialized skills and knowledge in this field.' }}</p>
+                </div>
+                <div class="career-score-badge">
+                  <div class="score-value">{{ career.score }}</div>
+                  <div class="score-label">Match</div>
+                </div>
+              </div>
+
+              <div class="career-actions">
+                <button class="btn-learn-more" onclick="window.open('https://www.google.com/search?q={{ career.career | urlencode }} career india', '_blank')">
+                  <span>Learn More</span>
+                  <span class="btn-icon">→</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+        {% else %}
+        <div class="empty-state">
+          <p>No career results available. Please retake the assessment.</p>
+        </div>
+        {% endif %}
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="action-buttons">
+        <button class="action-btn btn-primary" onclick="downloadPDF()">
+          <span class="btn-icon">📄</span>
+          <span>Download PDF Report</span>
+        </button>
+        <button class="action-btn btn-secondary" onclick="showShareLink()">
+          <span class="btn-icon">🔗</span>
+          <span>Share Results</span>
+        </button>
+        <button class="action-btn btn-secondary" onclick="window.location.href='/assessment'">
+          <span class="btn-icon">🔄</span>
+          <span>Retake Assessment</span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN: Profile & Tools -->
+    <div class="results-sidebar">
+      
+      <!-- Personality Profile -->
+      <div class="sidebar-card">
+        <div class="card-header">
+          <div class="card-icon">📊</div>
+          <div>
+            <h3>Your Personality Profile</h3>
+            <p>Your strength scores across key dimensions</p>
+          </div>
+        </div>
+
+        {% if attributes %}
+        <div class="attributes-list">
+          {% for attr, score in attributes.items() %}
+          {% set pct = (score * 10) if score*10 <= 100 else 100 %}
+          <div class="attribute-item">
+            <div class="attribute-header">
+              <span class="attribute-name">{{ attr|title }}</span>
+              <span class="attribute-score">{{ score }}</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="{{ pct }}"></div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </div>
+
+      <!-- AI Career Advisor -->
+      <div class="sidebar-card card-gradient">
+        <div class="card-header">
+          <div class="card-icon">🤖</div>
+          <div>
+            <h3>AI Career Advisor</h3>
+            <p>Get personalized advice for your top career match!</p>
+          </div>
+        </div>
+        <button class="btn-full btn-ai" onclick="window.location.href='/chatbot'">
+          <span>Get AI Advice</span>
+          <span class="btn-arrow">→</span>
+        </button>
+      </div>
+
+      <!-- Share Card -->
+      <div class="sidebar-card">
+        <div class="card-header">
+          <div class="card-icon">🔗</div>
+          <div>
+            <h3>Share Your Results</h3>
+            <p>Share this link with parents, teachers, or mentors</p>
+          </div>
+        </div>
+        <div class="share-block">
+          <input type="text" id="share-link" readonly class="share-input" placeholder="Loading share link...">
+          <button class="btn-copy" onclick="copyShareLink()">
+            <span>Copy Link</span>
+          </button>
+        </div>
+        <div class="social-share">
+          <button class="social-btn twitter" onclick="shareOnTwitter()">
+            <span>🐦</span>
+          </button>
+          <button class="social-btn facebook" onclick="shareOnFacebook()">
+            <span>📘</span>
+          </button>
+          <button class="social-btn linkedin" onclick="shareOnLinkedIn()">
+            <span>💼</span>
+          </button>
+          <button class="social-btn whatsapp" onclick="shareOnWhatsApp()">
+            <span>💬</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<script>
+const shareToken = "{{ share_token }}";
+const shareUrl = window.location.origin + "/share/" + shareToken;
+
+// On load: setup share link, confetti, and animate progress bars
+document.addEventListener('DOMContentLoaded', () => {
+  const input = document.getElementById('share-link');
+  if (input) input.value = shareUrl;
+
+  createConfetti();
+  animateProgressBars();
+});
+
+// Confetti celebration
+function createConfetti() {
+  const colors = ['#4f46e5','#22c55e','#f59e0b','#ef4444','#8b5cf6','#0ea5e9','#ec4899'];
+  const confettiCount = 70;
+
+  for (let i = 0; i < confettiCount; i++) {
+    setTimeout(() => {
+      const piece = document.createElement('div');
+      piece.className = 'confetti-piece';
+      const startX = Math.random() * window.innerWidth;
+      piece.style.left = startX + 'px';
+      piece.style.setProperty('--x-offset', (Math.random() * 160 - 80) + 'px');
+      piece.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+      piece.style.animationDuration = (Math.random() * 1.5 + 2.5) + 's';
+      document.body.appendChild(piece);
+
+      setTimeout(() => piece.remove(), 3500);
+    }, i * 30);
+  }
+}
+
+// Animate strength bars from 0 to their data-width
+function animateProgressBars() {
+  const fills = document.querySelectorAll('.progress-fill');
+  fills.forEach((el, index) => {
+    const target = el.getAttribute('data-width') || '0';
+    el.style.width = '0%';
+    setTimeout(() => {
+      el.style.width = target + '%';
+    }, 150 + index * 80);
+  });
+}
+
+function showShareLink() {
+  document.querySelector('.share-block').scrollIntoView({ behavior: 'smooth' });
+  const input = document.getElementById('share-link');
+  if (input) {
+    input.select();
+    setTimeout(() => {
+      alert('Share link is ready! Scroll down to the Share Your Results card to copy it.');
+    }, 300);
+  }
+}
+
+function copyShareLink() {
+  const input = document.getElementById('share-link');
+  if (!input) return;
+  input.select();
+  input.setSelectionRange(0, 99999);
+  document.execCommand('copy');
+  
+  const btn = event.target.closest('.btn-copy');
+  const originalText = btn.innerHTML;
+  btn.innerHTML = '<span>✓ Copied!</span>';
+  btn.style.background = '#10b981';
+  
+  setTimeout(() => {
+    btn.innerHTML = originalText;
+    btn.style.background = '';
+  }, 2000);
+}
+
+function shareOnTwitter() {
+  const text = encodeURIComponent("Check out my career assessment results from Career Compass!");
+  window.open(`https://twitter.com/intent/tweet?text=${text}&url=${encodeURIComponent(shareUrl)}`, '_blank');
+}
+
+function shareOnFacebook() {
+  window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`, '_blank');
+}
+
+function shareOnLinkedIn() {
+  window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}`, '_blank');
+}
+
+function shareOnWhatsApp() {
+  const text = encodeURIComponent("Check out my career assessment results from Career Compass! " + shareUrl);
+  window.open(`https://wa.me/?text=${text}`, '_blank');
+}
+
+function downloadPDF() {
+  const name = prompt("Enter your name for the report (optional):") || "";
+  const email = prompt("Enter your email for the report (optional):") || "";
+
+  const btn = event.target.closest('.action-btn');
+  const originalHTML = btn.innerHTML;
+  btn.innerHTML = '<span class="btn-icon">⏳</span><span>Generating...</span>';
+  btn.disabled = true;
+
+  fetch('/download-pdf', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      token: shareToken,
+      userDetails: { name, email }
+    })
+  })
+  .then(r => r.json())
+  .then(data => {
+    if (data.pdf) {
+      const a = document.createElement('a');
+      a.href = 'data:application/pdf;base64,' + data.pdf;
+      a.download = data.filename || 'career_report.pdf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      
+      btn.innerHTML = '<span class="btn-icon">✓</span><span>Downloaded!</span>';
+      setTimeout(() => {
+        btn.innerHTML = originalHTML;
+        btn.disabled = false;
+      }, 2000);
+    } else {
+      throw new Error(data.error || 'Unable to generate PDF');
+    }
+  })
+  .catch(err => {
+    console.error(err);
+    alert('Error generating PDF. Please try again.');
+    btn.innerHTML = originalHTML;
+    btn.disabled = false;
+  });
+}
+</script>
+{% endblock %}

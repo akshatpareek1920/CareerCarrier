@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block title %}AI Career Counselor - Career Carrier{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/chatbot.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="chatbot-page">
+    <div class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-robot"></i> AI Career Counselor</h1>
+            <p>Get instant answers to your career questions - available 24/7</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="chat-container">
+            <!-- Chat Header -->
+            <div class="chat-header">
+                <div class="bot-info">
+                    <div class="bot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div>
+                        <h3>Career Carrier AI</h3>
+                        <p class="status"><span class="status-dot"></span> Online</p>
+                    </div>
+                </div>
+                <button class="icon-btn" id="clear-chat" title="Clear Chat">
+                    <i class="fas fa-trash"></i>
+                </button>
+            </div>
+
+            <!-- Chat Messages -->
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>👋 Hello! I'm your AI Career Counselor. I can help you with:</p>
+                        <ul>
+                            <li>Career guidance and suggestions</li>
+                            <li>Educational pathways and courses</li>
+                            <li>Skills development advice</li>
+                            <li>College and career planning</li>
+                            <li>Industry insights and trends</li>
+                        </ul>
+                        <p>What would you like to know?</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Suggestions -->
+            <div class="quick-suggestions" id="quick-suggestions">
+                <button class="suggestion-btn" data-message="What career is best for me?">
+                    <i class="fas fa-question-circle"></i> What career is best for me?
+                </button>
+                <button class="suggestion-btn" data-message="How do I become a software engineer?">
+                    <i class="fas fa-code"></i> How to become a software engineer?
+                </button>
+                <button class="suggestion-btn" data-message="What skills do I need for data science?">
+                    <i class="fas fa-chart-bar"></i> Skills for data science?
+                </button>
+                <button class="suggestion-btn" data-message="Tell me about IITs and NITs">
+                    <i class="fas fa-university"></i> About IITs and NITs
+                </button>
+            </div>
+
+            <!-- Chat Input -->
+            <div class="chat-input">
+                <textarea 
+                    id="user-input" 
+                    placeholder="Type your career question here..." 
+                    rows="1"
+                ></textarea>
+                <button class="send-btn" id="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
+{% endblock %}

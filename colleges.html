@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+
+{% block title %}College Finder - Career Compass{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/colleges.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="colleges-page">
+    <div class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-graduation-cap"></i> Find Your Perfect College</h1>
+            <p>Discover the best colleges for your career goals, location, and budget</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Search Filters -->
+        <div class="search-section">
+            <h2>Search Criteria</h2>
+            <div class="search-form">
+                <div class="form-group">
+                    <label><i class="fas fa-briefcase"></i> Career/Stream</label>
+                    <select id="career-filter">
+                        <option value="">Select Career...</option>
+                        <option value="Engineering">Engineering</option>
+                        <option value="Medicine">Medicine</option>
+                        <option value="Management">Management</option>
+                        <option value="Design">Design</option>
+                        <option value="Law">Law</option>
+                        <option value="Arts">Arts & Humanities</option>
+                        <option value="Science">Science</option>
+                        <option value="Commerce">Commerce</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-map-marker-alt"></i> Location</label>
+                    <select id="location-filter">
+                        <option value="">Any Location</option>
+                        <option value="Delhi">Delhi NCR</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Jaipur">Jaipur</option>
+			<option value="Chennai">Chennai</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Kolkata">Kolkata</option>
+                        <option value="Other">Other Cities</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-rupee-sign"></i> Annual Fees Budget</label>
+                    <select id="budget-filter">
+                        <option value="">Any Budget</option>
+                        <option value="0-200000">Under ₹2 Lakhs</option>
+                        <option value="200000-500000">₹2-5 Lakhs</option>
+                        <option value="500000-1000000">₹5-10 Lakhs</option>
+                        <option value="1000000-2000000">₹10-20 Lakhs</option>
+                        <option value="2000000+">Above ₹20 Lakhs</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-building"></i> College Type</label>
+                    <select id="type-filter">
+                        <option value="">All Types</option>
+                        <option value="Government">Government</option>
+                        <option value="Private">Private</option>
+                        <option value="Deemed">Deemed University</option>
+                    </select>
+                </div>
+                
+                <button class="btn btn-primary" id="search-btn">
+                    <i class="fas fa-search"></i> Search Colleges
+                </button>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div class="results-section" id="results-section" style="display: none;">
+            <div class="results-header">
+                <h2>Search Results</h2>
+                <p id="results-count">Found 0 colleges</p>
+            </div>
+            
+            <div class="colleges-grid" id="colleges-grid">
+                <!-- Results will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Loading State -->
+        <div class="loading-state" id="loading-state" style="display: none;">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Searching colleges...</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/colleges.js') }}"></script>
+{% endblock %}

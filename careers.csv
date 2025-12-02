@@ -1,0 +1,101 @@
+career,description,technical,analytical,creative,social,leadership,medical,financial,policy,research,risk
+Software Engineer,Builds software applications and systems,1,1,0,0,0,0,0,0,0,0
+Data Scientist,Analyzes data to drive business decisions,1,1,0,0,0,0,0,0,1,0
+AI/ML Engineer,Builds machine learning models and AI systems,1,1,0,0,0,0,0,0,1,0
+Cybersecurity Analyst,Protects systems from security threats,1,1,0,0,0,0,0,0,0,0
+Web Developer,Creates websites and web applications,1,0,1,0,0,0,0,0,0,0
+Cloud Engineer,Manages cloud infrastructure and services,1,1,0,0,0,0,0,0,0,0
+DevOps Engineer,Automates development and deployment pipelines,1,1,0,0,1,0,0,0,0,1
+Mobile App Developer,Develops mobile applications for iOS/Android,1,0,1,0,0,0,0,0,0,0
+Full Stack Developer,Works on both frontend and backend systems,1,1,0,0,0,0,0,0,0,0
+Game Developer,Creates video games and interactive experiences,1,0,1,0,0,0,0,0,0,1
+Blockchain Developer,Builds decentralized applications and smart contracts,1,1,0,0,0,0,0,0,1,1
+Database Administrator,Manages and optimizes database systems,1,1,0,0,0,0,0,0,0,0
+Network Engineer,Designs and maintains network infrastructure,1,1,0,0,0,0,0,0,0,0
+QA Engineer,Tests software for bugs and quality assurance,1,1,0,0,0,0,0,0,0,0
+Systems Analyst,Analyzes and improves IT systems,1,1,0,0,0,0,0,0,1,0
+IT Project Manager,Manages technology projects and teams,1,1,0,1,1,0,0,0,0,1
+Backend Developer,Builds server-side application logic,1,1,0,0,0,0,0,0,0,0
+Frontend Developer,Creates user interfaces and client-side code,1,0,1,0,0,0,0,0,0,0
+Data Engineer,Builds data pipelines and infrastructure,1,1,0,0,0,0,0,0,0,0
+Solutions Architect,Designs technical solutions for business problems,1,1,0,0,1,0,0,0,0,0
+Embedded Systems Engineer,Develops software for hardware devices,1,1,0,0,0,0,0,0,0,0
+Robotics Engineer,Designs and programs robotic systems,1,1,1,0,0,0,0,0,1,0
+IoT Developer,Creates Internet of Things connected devices,1,1,0,0,0,0,0,0,0,0
+Site Reliability Engineer,Ensures system reliability and uptime,1,1,0,0,0,0,0,0,0,0
+Security Engineer,Implements security measures and protocols,1,1,0,0,0,0,0,0,0,0
+Chartered Accountant,"Manages accounts, audits, and taxation",0,1,0,0,0,0,1,0,0,0
+Investment Analyst,Researches investments and market trends,0,1,0,0,0,0,1,0,1,0
+Business Manager,Leads teams and business operations,0,1,0,0,1,0,0,0,0,1
+Marketing Manager,Plans and executes marketing strategies,0,0,1,0,1,0,0,0,0,1
+Entrepreneur,Starts and scales own business ventures,0,1,1,0,1,0,1,0,0,1
+Product Manager,Leads product strategy and development,0,1,1,1,1,0,1,0,0,1
+Project Manager,Manages projects from planning to delivery,0,1,0,1,1,0,0,0,0,0
+Business Analyst,Analyzes business processes and requirements,0,1,0,0,0,0,0,0,1,0
+Management Consultant,Advises companies on strategy and operations,0,1,0,1,1,0,1,0,1,0
+Financial Analyst,Analyzes financial data and forecasts,0,1,0,0,0,0,1,0,1,0
+Investment Banker,Provides financial advisory and capital raising,0,1,0,1,1,0,1,0,0,1
+Stock Broker,Trades stocks and securities for clients,0,1,0,1,0,0,1,0,0,1
+Tax Consultant,Provides tax planning and compliance advice,0,1,0,0,0,0,1,0,0,0
+HR Manager,Manages human resources and employee relations,0,0,0,1,1,0,0,0,0,0
+Operations Manager,Optimizes business operations and processes,0,1,0,0,1,0,0,0,0,0
+Supply Chain Manager,Manages logistics and supply chain operations,0,1,0,0,1,0,0,0,0,0
+Sales Manager,Leads sales teams and revenue growth,0,0,0,1,1,0,1,0,0,1
+Brand Manager,Manages brand strategy and positioning,0,0,1,1,0,0,0,0,0,0
+Market Research Analyst,Conducts market research and consumer insights,0,1,0,0,0,0,0,0,1,0
+Actuary,Analyzes financial risks using mathematics,0,1,0,0,0,0,1,0,1,0
+Doctor,Diagnoses and treats medical conditions,0,0,0,1,1,1,0,0,1,0
+Pharmacist,Prepares and dispenses medications,0,1,0,1,0,1,0,0,1,0
+Nurse,Provides patient care and medical support,0,0,0,1,0,1,0,0,0,0
+Biotechnologist,Works on biotechnology research and applications,0,1,0,0,0,1,0,0,1,0
+Dentist,Provides dental care and oral health services,0,0,0,1,0,1,0,0,0,0
+Physiotherapist,Treats physical injuries and movement disorders,0,0,0,1,0,1,0,0,0,0
+Nutritionist,Provides dietary advice and meal planning,0,1,0,1,0,1,0,0,1,0
+Medical Lab Technician,Conducts laboratory tests and analysis,0,1,0,0,0,1,0,0,0,0
+Radiologist,Interprets medical imaging for diagnosis,0,1,0,0,0,1,0,0,1,0
+Surgeon,Performs surgical operations on patients,0,1,0,1,1,1,0,0,1,1
+Veterinarian,Provides medical care for animals,0,0,0,1,0,1,0,0,1,0
+Occupational Therapist,Helps patients develop daily living skills,0,0,0,1,0,1,0,0,0,0
+Speech Therapist,Treats speech and communication disorders,0,0,0,1,0,1,0,0,0,0
+Public Health Specialist,Works on community health and disease prevention,0,1,0,1,0,1,0,1,1,0
+Healthcare Administrator,Manages healthcare facilities and operations,0,1,0,0,1,1,0,1,0,0
+Mechanical Engineer,Designs mechanical systems and machines,1,1,0,0,0,0,0,0,0,0
+Civil Engineer,Designs infrastructure and construction projects,1,1,0,0,0,0,0,0,0,0
+Electrical Engineer,Works on electrical systems and power,1,1,0,0,0,0,0,0,0,0
+Chemical Engineer,Develops chemical processes and products,1,1,0,0,0,0,0,0,1,0
+Aerospace Engineer,Designs aircraft and spacecraft systems,1,1,0,0,0,0,0,0,1,0
+Biomedical Engineer,Develops medical devices and equipment,1,1,0,0,0,1,0,0,1,0
+Environmental Engineer,Solves environmental and sustainability problems,1,1,0,0,0,0,0,1,1,0
+Industrial Engineer,Optimizes production processes and systems,1,1,0,0,0,0,0,0,0,0
+Petroleum Engineer,Extracts oil and gas resources,1,1,0,0,0,0,0,0,0,1
+Mining Engineer,Plans and manages mining operations,1,1,0,0,1,0,0,0,0,1
+Marine Engineer,Designs and maintains ship systems,1,1,0,0,0,0,0,0,0,0
+Automotive Engineer,Designs vehicles and automotive systems,1,1,1,0,0,0,0,0,0,0
+Structural Engineer,Designs building structures and foundations,1,1,0,0,0,0,0,0,0,0
+Materials Engineer,Develops and tests new materials,1,1,0,0,0,0,0,0,1,0
+Agricultural Engineer,Applies engineering to farming and agriculture,1,1,0,0,0,0,0,0,1,0
+Graphic Designer,Creates visual designs and graphics,0,0,1,0,0,0,0,0,0,0
+UI/UX Designer,Designs user interfaces and experiences,1,0,1,0,0,0,0,0,0,0
+Content Creator,Creates digital content and media,0,0,1,1,0,0,0,0,0,1
+Architect,Designs buildings and architectural spaces,1,1,1,0,0,0,0,0,0,0
+Video Editor,Edits and produces video content,1,0,1,0,0,0,0,0,0,0
+Animator,Creates animations and motion graphics,1,0,1,0,0,0,0,0,0,0
+3D Artist,Creates 3D models and visual effects,1,0,1,0,0,0,0,0,0,0
+Photographer,Captures professional photos and images,0,0,1,1,0,0,0,0,0,1
+Interior Designer,Designs interior spaces and layouts,0,0,1,1,0,0,0,0,0,0
+Fashion Designer,Designs clothing and fashion products,0,0,1,0,0,0,0,0,0,1
+Industrial Designer,Designs consumer products and goods,1,0,1,0,0,0,0,0,0,0
+Game Designer,Designs game mechanics and experiences,0,1,1,0,0,0,0,0,0,1
+Illustrator,Creates illustrations and artwork,0,0,1,0,0,0,0,0,0,0
+Motion Graphics Designer,Creates animated graphics and visual effects,1,0,1,0,0,0,0,0,0,0
+Art Director,Leads creative vision for projects,0,0,1,1,1,0,0,0,0,1
+Journalist,Reports news and writes stories,0,0,1,1,0,0,0,0,0,0
+Public Relations Specialist,Manages public image and communications,0,0,1,1,0,0,0,0,0,0
+Copywriter,Writes marketing and advertising copy,0,0,1,0,0,0,0,0,0,0
+Social Media Manager,Manages social media presence and strategy,0,0,1,1,0,0,0,0,0,0
+Digital Media Specialist,Handles digital content strategy and ads,0,0,1,1,0,0,1,0,0,1
+Lawyer,Provides legal representation and counsel,0,1,0,1,1,0,0,1,1,0
+Civil Services Officer,Works in government administration and policy,0,1,0,1,1,0,0,1,1,0
+Judge,Presides over legal proceedings,0,1,0,1,1,0,0,1,1,0
+Legal Advisor,Provides legal advice to organizations,0,1,0,1,0,0,0,1,1,0
+Policy Analyst,Analyzes and develops public policies,0,1,0,0,0,0,0,1,1,0

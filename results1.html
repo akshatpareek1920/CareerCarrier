@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block title %}Your Career Results - Career Carrier{% endblock %}
+
+{% block extra_css %}{% endblock %}
+
+{% block content %}
+<div class="results-page container">
+    {% if top10 and top10|length > 0 %}
+        <h1><i class="fas fa-trophy"></i> Your Top Career Matches</h1>
+        <p style="color: var(--muted); margin-bottom: 20px;">
+            Ranked from strongest to weakest match based on your unique profile.
+        </p>
+
+        {% for career in top10 %}
+        <div class="result-card">
+            <h2>#{{ loop.index }} — {{ career.career }}</h2>
+            <p>
+                {{ career.description or
+                   'Career focused on applying specialized skills and knowledge in this field.' }}
+            </p>
+
+            {% if career.get('salary_range') or career.get('salaryrange') or career.get('growth') or career.get('demand') %}
+            <p>
+                <strong>Snapshot:</strong>
+                {% if career.get('salary_range') or career.get('salaryrange') %}
+                    Salary: {{ career.salary_range or career.salaryrange }}
+                {% endif %}
+                {% if career.get('growth') %} · Growth: {{ career.growth }}{% endif %}
+                {% if career.get('demand') %} · Demand: {{ career.demand }}{% endif %}
+            </p>
+            {% endif %}
+
+            {% if career.skills %}
+            <p><strong>Key Skills:</strong> {{ career.skills|join(', ') }}</p>
+            {% endif %}
+
+            {% if career.education %}
+            <p><strong>Education:</strong> {{ career.education }}</p>
+            {% endif %}
+
+            {% if career.courses and career.courses|length > 0 %}
+            <p><strong>Recommended Courses:</strong></p>
+            <ul>
+                {% for course in career.courses %}
+                <li>
+                    {{ course.name }} — {{ course.platform }}
+                    {% if course.link %}
+                        (<a href="{{ course.link }}" target="_blank">View</a>)
+                    {% endif %}
+                </li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+        </div>
+        {% endfor %}
+    {% else %}
+        <h1>Your Career Results</h1>
+        <p>No career results available. Please retake the assessment.</p>
+    {% endif %}
+</div>
+{% endblock %}

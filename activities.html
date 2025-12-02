@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+
+{% block title %}Co-Curricular Activities - Career Compass{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/activities.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="activities-page">
+    <div class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-running"></i> Co-Curricular Activities</h1>
+            <p>Enhance your skills and boost your career profile with these opportunities</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="activity-categories">
+            <button class="category-btn active" data-category="all">
+                <i class="fas fa-th"></i> All Activities
+            </button>
+            <button class="category-btn" data-category="competitions">
+                <i class="fas fa-trophy"></i> Competitions
+            </button>
+            <button class="category-btn" data-category="certifications">
+                <i class="fas fa-certificate"></i> Certifications
+            </button>
+            <button class="category-btn" data-category="internships">
+                <i class="fas fa-briefcase"></i> Internships
+            </button>
+            <button class="category-btn" data-category="volunteering">
+                <i class="fas fa-hands-helping"></i> Volunteering
+            </button>
+        </div>
+
+        <div class="activities-grid">
+            <!-- Competitions -->
+            <div class="activity-card" data-category="competitions">
+                <div class="activity-icon competitions">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h3>Hackathons & Coding Competitions</h3>
+                <p>Participate in national and international coding competitions to showcase your programming skills.</p>
+                <div class="activity-meta">
+                    <span class="badge">Tech</span>
+                    <span class="difficulty">Intermediate</span>
+                </div>
+                <ul class="activity-list">
+                    <li><i class="fas fa-check"></i> Smart India Hackathon</li>
+                    <li><i class="fas fa-check"></i> Google Code Jam</li>
+                    <li><i class="fas fa-check"></i> HackerRank Competitions</li>
+                </ul>
+            </div>
+
+            <!-- Certifications -->
+            <div class="activity-card" data-category="certifications">
+                <div class="activity-icon certifications">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3>Professional Certifications</h3>
+                <p>Earn industry-recognized certifications to stand out in job applications and demonstrate expertise.</p>
+                <div class="activity-meta">
+                    <span class="badge">Career</span>
+                    <span class="difficulty">All Levels</span>
+                </div>
+                <ul class="activity-list">
+                    <li><i class="fas fa-check"></i> AWS Certifications</li>
+                    <li><i class="fas fa-check"></i> Google Professional Certificates</li>
+                    <li><i class="fas fa-check"></i> Microsoft Certifications</li>
+                </ul>
+            </div>
+
+            <!-- Internships -->
+            <div class="activity-card" data-category="internships">
+                <div class="activity-icon internships">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Summer Internships</h3>
+                <p>Gain real-world experience through internships at top companies and startups.</p>
+                <div class="activity-meta">
+                    <span class="badge">Experience</span>
+                    <span class="difficulty">Beginner</span>
+                </div>
+                <ul class="activity-list">
+                    <li><i class="fas fa-check"></i> Internshala opportunities</li>
+                    <li><i class="fas fa-check"></i> LinkedIn internships</li>
+                    <li><i class="fas fa-check"></i> Company career pages</li>
+                </ul>
+            </div>
+
+            <!-- Volunteering -->
+            <div class="activity-card" data-category="volunteering">
+                <div class="activity-icon volunteering">
+                    <i class="fas fa-hands-helping"></i>
+                </div>
+                <h3>Social Service & NGO Work</h3>
+                <p>Make a difference while developing leadership and teamwork skills through volunteering.</p>
+                <div class="activity-meta">
+                    <span class="badge">Social</span>
+                    <span class="difficulty">All Levels</span>
+                </div>
+                <ul class="activity-list">
+                    <li><i class="fas fa-check"></i> Teach for India</li>
+                    <li><i class="fas fa-check"></i> NSS (National Service Scheme)</li>
+                    <li><i class="fas fa-check"></i> Local NGO partnerships</li>
+                </ul>
+            </div>
+
+            <!-- More activities -->
+            <div class="activity-card" data-category="competitions">
+                <div class="activity-icon competitions">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h3>Business Case Competitions</h3>
+                <p>Solve real business problems and compete with students from top B-schools across India.</p>
+                <div class="activity-meta">
+                    <span class="badge">Business</span>
+                    <span class="difficulty">Advanced</span>
+                </div>
+                <ul class="activity-list">
+                    <li><i class="fas fa-check"></i> IIM Case Competitions</li>
+                    <li><i class="fas fa-check"></i> Mahindra War Room</li>
+                    <li><i class="fas fa-check"></i> BCG Strategy Cup</li>
+                </ul>
+            </div>
+
+            <div class="activity-card" data-category="certifications">
+                <div class="activity-icon certifications">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3>Online Course Certificates</h3>
+                <p>Complete specialized courses from top universities and earn verified certificates.</p>
+                <div class="activity-meta">
+                    <span class="badge">Learning</span>
+                    <span class="difficulty">All Levels</span>
+                </div>
+                <ul class="activity-list">
+                    <li><i class="fas fa-check"></i> Coursera Specializations</li>
+                    <li><i class="fas fa-check"></i> edX MicroMasters</li>
+                    <li><i class="fas fa-check"></i> Udacity Nanodegrees</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Career Carrier - Your Future Starts Here{% endblock %}</title>
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    {# Intro animation ONLY on homepage #}
+    {% if request.endpoint == 'homepage' %}
+    <!-- Superior Intro Animation Overlay -->
+    <div id="intro-overlay" class="intro-overlay">
+        <div class="intro-orbit">
+            <div class="orbit-dot orbit-dot-1"></div>
+            <div class="orbit-dot orbit-dot-2"></div>
+            <div class="orbit-dot orbit-dot-3"></div>
+        </div>
+        <div class="intro-logo">
+            <div class="brand-logo brand-logo-big">
+                <div class="brand-logo-inner">CC</div>
+                <div class="brand-logo-arrow">
+                    <i class="fas fa-arrow-up-right"></i>
+                </div>
+            </div>
+            <div class="intro-text-main">Career Carrier</div>
+            <div class="intro-text-sub">Launch your future, step by step</div>
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="{{ url_for('homepage') }}" class="brand">
+                <span class="brand-logo">
+                    <span class="brand-logo-inner">CC</span>
+                    <span class="brand-logo-arrow">
+                        <i class="fas fa-arrow-up-right"></i>
+                    </span>
+                </span>
+                <span>Career Carrier</span>
+            </a>
+            
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li>
+                    <a href="{{ url_for('homepage') }}" class="nav-link {% if request.endpoint == 'homepage' %}active{% endif %}">
+                        <i class="fas fa-home"></i> Home
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ url_for('assessment') }}" class="nav-link {% if request.endpoint == 'assessment' %}active{% endif %}">
+                        <i class="fas fa-clipboard-check"></i> Assessment
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ url_for('colleges') }}" class="nav-link {% if request.endpoint == 'colleges' %}active{% endif %}">
+                        <i class="fas fa-graduation-cap"></i> Colleges
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ url_for('chatbot') }}" class="nav-link {% if request.endpoint == 'chatbot' %}active{% endif %}">
+                        <i class="fas fa-robot"></i> AI Chat
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ url_for('portfolio') }}" class="nav-link {% if request.endpoint == 'portfolio' %}active{% endif %}">
+                        <i class="fas fa-id-card"></i> Portfolio
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ url_for('contact') }}" class="nav-link {% if request.endpoint == 'contact' %}active{% endif %}">
+                        <i class="fas fa-envelope"></i> Contact
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="icon-btn" id="dark-toggle" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>
+                    <span class="brand-logo">
+                        <span class="brand-logo-inner">CC</span>
+                        <span class="brand-logo-arrow">
+                            <i class="fas fa-arrow-up-right"></i>
+                        </span>
+                    </span>
+                    Career Carrier
+                </h3>
+                <p>Empowering students to discover their perfect career path through AI-powered assessments and guidance.</p>
+                <p style="margin-top: 12px; color: var(--muted); font-size: 14px;">
+                    © 2025 Career Carrier. All rights reserved.
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="{{ url_for('homepage') }}">Home</a></li>
+                    <li><a href="{{ url_for('assessment') }}">Take Assessment</a></li>
+                    <li><a href="{{ url_for('colleges') }}">College Finder</a></li>
+                    <li><a href="{{ url_for('chatbot') }}">AI Counselor</a></li>
+                    <li><a href="{{ url_for('analytics') }}">Analytics</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect With Us</h4>
+                <div class="social-links">
+                    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+                <p style="margin-top: 16px; color: var(--muted); font-size: 14px;">
+                    <i class="fas fa-envelope"></i> careercarriersite@gmail.com |  +91 701438987, +91 9256299747
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/navigation.js') }}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>
